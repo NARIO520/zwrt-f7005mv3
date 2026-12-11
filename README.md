@@ -2,7 +2,7 @@
 
 GitHub Actions 在线编译 [fxfall/ZWRT](https://github.com/fxfall/ZWRT) 的 **ZTE ZXHN F7005MV3** 固件。
 
-**纯上游编译**：直接克隆上游 `master`，不打补丁、不注入 `files/`、不改任何源码，只用 `.config` 三行目标选择。
+**纯上游编译**：直接克隆上游 `next`（v3.0 测试分支），不打补丁、不注入 `files/`、不改任何源码，只用 `.config` 三行目标选择。
 
 ## 机型信息
 
@@ -20,7 +20,7 @@ GitHub Actions 在线编译 [fxfall/ZWRT](https://github.com/fxfall/ZWRT) 的 **
 | 工作流 | 内容 | Release tag |
 |---|---|---|
 | `Build ZWRT F7005MV3` | 上游默认配置 | `zwrt-F7005MV3-<日期>-<sha>` |
-| `Build ZWRT F7005MV3 full (6 plugins)` | 额外编入 5 个插件 | `zwrt-F7005MV3-full-<日期>-<sha>` |
+| `Build ZWRT F7005MV3 full (6 plugins)` | 额外编入 6 个插件 | `zwrt-F7005MV3-full-<日期>-<sha>` |
 
 两套 tag / artifact 名互不覆盖，可按需选刷。
 
@@ -55,7 +55,7 @@ full 版为支持 eBPF 额外启用宿主 LLVM 工具链与内核 `CONFIG_DEBUG_
 
 ## 刷机红线
 
-TTL 刷机教程与分区说明见上游 [`docs/README.md`](https://github.com/fxfall/ZWRT/blob/master/docs/README.md)。
+TTL 刷机教程与分区说明见上游 [`docs/README.md`](https://github.com/fxfall/ZWRT/blob/next/docs/README.md)。
 本仓库只负责编译，**不保证**任何机型的刷机安全性。
 
 ## 注意
