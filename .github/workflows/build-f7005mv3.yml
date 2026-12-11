@@ -27,7 +27,7 @@ env:
   DEVICE: zte_f7005mv3
   DEVICE_LABEL: F7005MV3
   UPSTREAM: fxfall/ZWRT
-  UPSTREAM_REF: master
+  UPSTREAM_REF: next
 
 jobs:
   build:
