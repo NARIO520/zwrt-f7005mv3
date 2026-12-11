@@ -19,10 +19,10 @@ GitHub Actions 在线编译 [fxfall/ZWRT](https://github.com/fxfall/ZWRT) 的 **
 
 | 工作流 | 内容 | Release tag |
 |---|---|---|
-| `Build ZWRT F7005MV3` | 上游默认配置 | `zwrt-F7005MV3-<日期>-<sha>` |
-| `Build ZWRT F7005MV3 full (6 plugins)` | 额外编入 6 个插件 | `zwrt-F7005MV3-full-<日期>-<sha>` |
+| `Build ZWRT F7005MV3` | 上游默认配置（plain） | `zwrt-F7005MV3-<日期>-<sha>` |
+| `Build ZWRT F7005MV3 full (6 plugins)` | 额外编入 6 个插件（full） | `zwrt-F7005MV3-<日期>-<sha>`（与 plain 共用） |
 
-两套 tag / artifact 名互不覆盖，可按需选刷。
+两套固件**合并发布到同一个 Release**：plain 为原名，full 版文件名带 `-full` 后缀，可按需选刷。
 
 **full 版额外编入的 6 个插件**（都是上游树内置包，无 feed、无源码改动）：
 
