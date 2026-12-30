@@ -2,7 +2,7 @@
 
 GitHub Actions 在线编译 [fxfall/ZWRT](https://github.com/fxfall/ZWRT) 的 **ZTE ZXHN F7005MV3**（`zte,f7005mv3` / `zte,zxhn-f7005mv3`，中国移动定制版）固件。
 
-**纯上游编译**：直接克隆上游 `next`（v4.0 分支），不打补丁、不注入 `files/`、不改任何源码，仅通过 `.config` 选择目标与软件包。
+**纯上游编译**：直接克隆上游默认分支 `master`（v4.0 · NNP 架构），不打补丁、不注入 `files/`、不改任何源码，仅通过 `.config` 选择目标与软件包。
 
 ## 机型信息
 
@@ -63,7 +63,7 @@ Actions artifact 名为 `zwrt-F7005MV3-{plain,full}-<上游短 SHA>`，Release t
 
 ## 刷机红线
 
-TTL 刷机教程与分区说明见上游 [`docs/README.md`](https://github.com/fxfall/ZWRT/blob/next/docs/README.md)。
+TTL 刷机教程与分区说明见上游 [`docs/README.md`](https://github.com/fxfall/ZWRT/blob/master/docs/README.md)。
 本仓库只负责编译，**不保证**刷机安全性；F7005MV3 在上游文档中标注已实测，但首次刷机需按文档修改并保存 U-Boot 环境变量，刷机前务必通读上游文档。
 
 ## 注意
